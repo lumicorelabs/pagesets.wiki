@@ -476,13 +476,13 @@ Chrome can disable extension shortcuts if there’s a conflict. Go to `chrome://
 - New Feature: **Right-click context menu:** Right-click any page and select **Start PageSets** to open the popup instantly.
 - New Feature (User Request): **Reload from file:** The **↺ Reload** icon on each library card re-reads your source `.txt` or `.json` file and updates the saved PageSet—no re-import needed after editing.
 - New Feature (User Request): **Double-click is the primary launch action:** Double-click any card to launch. This is now the default, recommended way to open PageSets from your library.
-- Chrome Bug (Workaround): **Chrome 146 confirmed:** Tab group name and color render correctly on Chrome 146, and the Chrome 145 workaround code has been removed.
-- Fixed: `@color` directives with inline comments now parse correctly.
+Chrome Bug: (Worarlond) **Chrome 146 confirmed:** Tab group name and color render correctly on Chrome 146, and the Chrome 145 workaround code has been removed.
+Fixed: - `@color` directives with inline comments now parse correctly.
 
 ---
 
-*PageSets 1.2.0 Created and Developed by LumiCore Software · [pagesets.co](https://pagesets.co) · support@pagesets.co*
+***PageSets 1.2.0 Created and Developed by LumiCore Software · [pagesets.co](https://pagesets.co) · support@pagesets.co*
 
-*Copyright (c) 2026 LumiCore Software - All Rights Reserved*
+*Copyright (c) 2025 LumiCore Software - All Rights Reserved*
 
 ---
