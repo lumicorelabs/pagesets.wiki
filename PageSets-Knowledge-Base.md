@@ -279,7 +279,7 @@ No additional setup is required for core PageSets features.
 Mac users can utilize the `@title` directive to set the Chrome Window Title using the **PageSets Pro** macOS application (**PageSets.app**). 
  - **To Enable Window Naming**
 
-1. Download **PageSets.app** from **[pagesets.co/download](https://pagesets.co/download)**.
+1. Download **PageSets.app** from **[pagesets.co/upgrade](https://pagesets.co/upgrade.html)**.
 2. Move **PageSets.app** to your **Applications** folder.
 3. From your **Applications** folder, Launch **PageSets.app**. If macOS requests it, open **System Settings, | Privacy & Security** and Click **Open Anyway.** It's possible, you may need to confirm this again.
 4. Window Titles will now be applied automatically when you launch PageSet's that includes the `@title` directive in their configuration file.
@@ -476,7 +476,7 @@ Chrome can disable extension shortcuts if there’s a conflict. Go to `chrome://
 - New Feature: **Right-click context menu:** Right-click any page and select **Start PageSets** to open the popup instantly.
 - New Feature (User Request): **Reload from file:** The **↺ Reload** icon on each library card re-reads your source `.txt` or `.json` file and updates the saved PageSet—no re-import needed after editing.
 - New Feature (User Request): **Double-click is the primary launch action:** Double-click any card to launch. This is now the default, recommended way to open PageSets from your library.
-Chrome Bug: (Worarlond) **Chrome 146 confirmed:** Tab group name and color render correctly on Chrome 146, and the Chrome 145 workaround code has been removed.
+Chrome Bug: (Workaround) **Chrome 146 confirmed:** Tab group name and color render correctly on Chrome 146, and the Chrome 145 workaround code has been removed.
 Fixed: - `@color` directives with inline comments now parse correctly.
 
 ---
