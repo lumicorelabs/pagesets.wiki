@@ -22,7 +22,7 @@ You can then relaunch them anytime with a single click (or a keyboard shortcut, 
 
 ### Install from the Chrome Web Store
 
-1. Open Chrome and visit the **[PageSets listing on the Chrome Web Store](https://chrome.google.com/webstore)**.
+1. Open Chrome and visit the **[PageSets listing on the Chrome Web Store](https://chromewebstore.google.com/detail/pagesets/inmidfdnkfljfmnokogogpjnbfpelddf)**.
 2. Click **Add to Chrome**.
 3. When prompted, click **Add extension** to confirm.
 4. PageSets is now installed. You’ll see the **puzzle-piece** icon in your Chrome toolbar.
@@ -305,7 +305,7 @@ Support for Windows is planned for a future version. Your `@title` directive wil
 
 **Installation on Windows:**
 1. Open Chrome on Windows
-2. Visit the **[PageSets Chrome Web Store listing](https://chrome.google.com/webstore)** *(link)*
+2. Visit the **[PageSets Chrome Web Store listing](https://chromewebstore.google.com/detail/pagesets/inmidfdnkfljfmnokogogpjnbfpelddf)** *(link)*
 3. Click **Add to Chrome → Add extension**
 4. Pin PageSets to your toolbar via the Extensions menu (puzzle-piece icon)
 5. Use `Ctrl+Shift+L` to open PageSets via keyboard shortcut
