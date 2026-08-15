@@ -546,4 +546,3 @@ Chrome can disable extension shortcuts if there's a conflict. Go to `chrome://ex
 *Copyright (c) 2025–2026 LumiCore Software - All Rights Reserved*
 
 ---
-
