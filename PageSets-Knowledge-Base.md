@@ -1,8 +1,5 @@
-# PageSets Wiki — v2
 
----
-
-## 1. Getting Started
+## 1. PageSets Getting Started
 
 PageSets helps you reopen the same set of websites—already organized into tab groups—in seconds.
 
