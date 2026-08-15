@@ -172,7 +172,7 @@ The **Reload** icon (↺) on each library card re-reads your source file and upd
 | File moved or deleted | An error appears because the source file can't be found. |
 | Permission denied | PageSets keeps the last, most current version (nothing launches). |
 
-### Visual feedback after reload *(v2.0)*
+### Visual feedback after reload *(v2.1.100)*
 
 After a successful reload the card's meta line (tab count + last-used date) turns **green** and displays the updated tab count and **"just now"**. The green indicator stays until the next time you open the popup, giving you a clear visual confirmation that the data is fresh.
 
@@ -224,7 +224,7 @@ Your library shows your **3 most recent** PageSets. *(Up to 50 in **Pro**)*
 | Control | Action |
 |:---:|---|
 | **Double-Click Card** | Launch the PageSet |
-| **✏ Edit** | Open the Edit PageSet modal to rename, recolor, or change launch settings *(v2.0)* |
+| **✏ Edit** | Open the Edit PageSet modal to rename, recolor, or change launch settings *(v2.1.100)* |
 | **↺ Reload** | Re-read the source file and update the saved PageSet |
 | **🗑 Trash** | Remove from your library *(does not delete the source file)* |
 | **✕ Close** | Close the PageSet's active window *(Pro)* |
@@ -240,7 +240,7 @@ Starred PageSets stay at the top of your library and rank higher in **Quick** *"
 
 ---
 
-## 8. Edit PageSet *(v2.0)*
+## 8. Edit PageSet *(v2.1.100)*
 
 The **Edit PageSet** modal lets you rename a PageSet or change its launch settings directly from the popup — no file editing required.
 
@@ -489,7 +489,7 @@ Your `.txt` and `.json` source files on disk are unaffected—reinstall PageSets
 
 Yes — two ways:
 
-**In the popup (v2.0):** Hover over the card and click the **✏ pencil** icon (or right-click the card). The **Edit PageSet** modal opens. Update the Name field and click **Save**. No file editing required.
+**In the popup (v2.1.100):** Hover over the card and click the **✏ pencil** icon (or right-click the card). The **Edit PageSet** modal opens. Update the Name field and click **Save**. No file editing required.
 
 **In your source file:** Edit the `@name` directive (`.txt`) or `dashboard.name` field (`.json`), then click **↺ Reload** on the card to update it.
 
@@ -541,8 +541,9 @@ Chrome can disable extension shortcuts if there's a conflict. Go to `chrome://ex
 
 ---
 
-*PageSets 2.0.0 Created and Developed by LumiCore Software · [pagesets.co](https://pagesets.co) · support@pagesets.co*
+*PageSets 2.1.100 Created and Developed by LumiCore Software · [pagesets.co](https://pagesets.co) · support@pagesets.co*
 
 *Copyright (c) 2025–2026 LumiCore Software - All Rights Reserved*
 
 ---
+
